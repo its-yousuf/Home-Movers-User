@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Home Movers</string>
+    <string name="url">https://6824c881.ngrok.io</string>
+    <!--    <string name="url">https://d28b6628.ngrok.io/api/</string>-->
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_maps">Map</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nullString" />
+    <string name="signup_text"><u>Don\'t have account? Signup.</u></string>
+    <string name="login_text"><u>Already have account? Login.</u></string>
+</resources>

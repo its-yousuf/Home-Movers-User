@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/mainRL"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/round_dialog"
+        android:layout_marginBottom="15pt"
+        android:layout_marginTop="3pt"
+        android:layout_marginLeft="3pt"
+        android:layout_marginRight="3pt"
+        android:gravity="center">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/dialog_titleTV"
+            android:layout_margin="5pt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Finding you a driver..."
+            android:textStyle="bold"
+            android:gravity="center"
+            style="@style/LargeTVPrimaryDark"/>
+
+        <com.github.ybq.android.spinkit.SpinKitView
+            android:id="@+id/dialog_loaderSKV"
+            android:layout_below="@id/dialog_titleTV"
+            style="@style/SpinKitView.Large.FoldingCube"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="15pt"
+            app:SpinKit_Color="@color/colorPrimary" />
+
+    </RelativeLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/dialog_cancelBN"
+        android:layout_centerHorizontal="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20pt"
+        android:text="cancel"
+        android:background="@drawable/round_button"
+        android:textAllCaps="true"
+        android:textColor="@color/colorWhite"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textStyle="bold"
+        android:paddingLeft="15pt"
+        android:paddingRight="15pt"
+        app:layout_anchor="@id/mainRL"
+        app:layout_anchorGravity="bottom|center_horizontal"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="colorPrimary">#F72E2E</color>
+    <color name="colorPrimaryDark">#C62828</color>
+    <color name="colorAccent">#F72E2E</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorBlue">#00007f</color>
+    <color name="colorGrey">#D3D3D3</color>
+    <color name="colorBlack">#000000</color>
+    <color name="colorTheme">#330019</color>
+    <color name="colorTry">#FF3333</color>
+    <color name="colorOrange">#ffa500</color>
+    <color name="box_stroke_color">#f4f6f7</color>
+    <color name="colorBlueLight">#0000ff</color>
+    <color name="colorRedLight">#1FF72E2E</color>
+    <color name="colorGreen">#7EDC12</color>
+
+</resources>

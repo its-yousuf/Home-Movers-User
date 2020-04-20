@@ -1,0 +1,846 @@
+[
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_arrow_left.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_arrow_left.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_add.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_add.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_round_dialog.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/round_dialog.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_delete.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_delete.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_map_marker.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/map_marker.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_dialog_finding_driver.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/dialog_finding_driver.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_delete.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_delete.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_placeholder.jpg.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/placeholder.jpg"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_layers.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_layers.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_check.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_check.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_close.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_close.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_item_vehicle.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/item_vehicle.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_settings_outline.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/settings_outline.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_history.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/history.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/menu_searchbar.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/menu/searchbar.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_map_marker.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/map_marker.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_close.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_close.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-v24_ic_launcher_foreground.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_history.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/history.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_group.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_group.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_settings_outline.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/settings_outline.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_mail.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_mail.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_group.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_group.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_account.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/account.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_call.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_call.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_app_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable-xhdpi/app_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_profile.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_profile.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_edit.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_edit.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_edit.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_edit.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_account_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/account_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_account_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/account_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_dashboard.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_current_location.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_current_location.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_current_location.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_current_location.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_layers.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_layers.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_back_arrow.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_back_arrow.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_close.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_close.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_vehicle.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_vehicle.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_mobile.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_mobile.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_arrow_left.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_arrow_left.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_minus.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_minus.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_arrow_left.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_arrow_left.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_logout.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/logout.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_mobile.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_mobile.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_minus.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_select_item.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_select_item.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_add.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_add.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_logout.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/logout.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_call.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_call.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_add.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_add.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_layers.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_layers.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_login.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_group.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_group.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_mail.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_mail.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_mobile.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_mobile.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_circle.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_circle.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_add.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_add.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_arrow_left.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_arrow_left.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_add.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_add.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_account.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/account.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_call.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_call.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_settings_outline.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/settings_outline.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_edit.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_edit.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_back_arrow.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_back_arrow.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_logout.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/logout.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_account.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/account.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_logout.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/logout.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_minus.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_minus.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_layers.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_layers.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_app_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable-ldpi/app_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_edit.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_edit.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_setting.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_setting.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_call.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_call.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_mobile.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_mobile.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_dialog_progress_bar.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/dialog_progress_bar.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/anim_relative_layout_bottom_up.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/anim/relative_layout_bottom_up.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_settings_outline.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/settings_outline.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_map_marker.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/map_marker.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_history.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/history.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_map_marker.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/map_marker.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_history.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/history.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_border.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/border.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_edit.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_edit.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_history.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_history.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_check.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_check.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_layers.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_layers.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/anim_relative_layout_bottom_down.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/anim/relative_layout_bottom_down.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_app_toolbar.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/app_toolbar.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_logout.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/logout.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_add.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_add.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_logout.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/logout.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_otp.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_otp.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_app_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable-mdpi/app_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_fetch_url.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_fetch_url.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_delete.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_delete.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_current_location.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_current_location.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_close.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_close.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_current_location.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_current_location.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_arrow_left.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_arrow_left.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_minus.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_mail.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_mail.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_account_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/account_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_launcher_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_check.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_check.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_account_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/account_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_item_furniture.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/item_furniture.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_account_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/account_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_edit.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_edit.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_dialog_edit_profile.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/dialog_edit_profile.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_delete.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_delete.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_back_arrow.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_back_arrow.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_homemovers.gif.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/homemovers.gif"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_app_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable-xxxhdpi/app_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_account.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/account.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_app_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable-xxhdpi/app_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_account.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/account.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_current_location.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_current_location.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_map_marker.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/map_marker.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_call.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_call.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_check.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_check.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_back_arrow.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_back_arrow.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_mobile.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_mobile.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_current_location.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_current_location.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_mail.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_mail.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_edit.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_edit.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_check.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_check.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_settings_outline.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/settings_outline.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_mobile.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_mobile.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_close_background.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/close_background.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_back_arrow.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_back_arrow.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_mail.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_mail.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_minus.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_settings_outline.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/settings_outline.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_delete.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_delete.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_nav_header_drawer.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/nav_header_drawer.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_white_border.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/white_border.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_current_location.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_current_location.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_call.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_call.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_close.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_close.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/menu_nav_menu.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/menu/nav_menu.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_history.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/history.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_account_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/account_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_settings_outline.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/settings_outline.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-tvdpi_app_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable-tvdpi/app_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_launcher_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_check.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_check.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_add.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_add.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_map_marker.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/map_marker.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_delete.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_delete.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_wallpaper1.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/wallpaper1.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_group.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_group.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_summary.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_summary.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_mail.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_mail.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_group.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_group.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_splash.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_logout.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/logout.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_account.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/account.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_minus.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_arrow_left.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_arrow_left.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_fetch.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_fetch.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_history.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/history.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_launcher_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_launcher_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_close.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_close.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_group.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_group.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_map_marker.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/map_marker.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_history.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/history.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_sign_up.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_sign_up.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_curve_relative_layout_half.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/curve_relative_layout_half.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_layers.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_layers.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_call.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_call.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_group.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_group.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_round_button.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable-xxxhdpi/round_button.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_mobile.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_mobile.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_back_arrow.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_back_arrow.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_circle.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_circle.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_pin_selector_color.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/pin_selector_color.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/layout_activity_request.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/layout/activity_request.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_arrow_left.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_arrow_left.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_account_circle.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/account_circle.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_close.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_close.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_account.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/account.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-anydpi-v21_ic_launcher_background.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-anydpi-v21/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_check.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_check.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_delete.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-hdpi/ic_delete.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_login_signup_view.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/login_signup_view.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_mail.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_mail.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_minus.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable_curve_linear_layout_card_view.xml.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable/curve_linear_layout_card_view.xml"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_launcher_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-hdpi_app_background.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/src/main/res/drawable-hdpi/app_background.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_back_arrow.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-ldpi/ic_back_arrow.png"
+    },
+    {
+        "merged": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_layers.png.flat",
+        "source": "/Users/muhammadyousuf/StudioProjects/homemoversfyp/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_layers.png"
+    }
+]

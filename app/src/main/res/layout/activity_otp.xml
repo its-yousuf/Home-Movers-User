@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.OtpActivity"
+    android:id="@+id/mainRL">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/backgroundIV"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:alpha="0.9"
+        android:tint="#2FFFFFFF"/>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/backFAB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="5pt"
+        app:fabSize="mini"
+        android:src="@drawable/ic_arrow_left"/>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@drawable/login_signup_view"
+        android:layout_margin="5pt">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/codeLabelTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter Code"
+            android:textColor="@color/colorPrimary"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="10pt"
+            android:shadowColor="@color/colorBlack"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="2"/>
+
+        <com.chaos.view.PinView
+            android:id="@+id/otpCodePV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/codeLabelTV"
+            android:layout_centerInParent="true"
+            style="@style/PinWidget.PinView"
+            android:textColor="@color/colorWhite"
+            app:itemCount="6"
+            app:itemWidth="25pt"
+            app:itemHeight="25pt"
+            app:itemRadius="2pt"
+            app:lineWidth="1pt"
+            android:inputType="number"
+            android:layout_marginBottom="5pt"
+            app:lineColor="@drawable/pin_selector_color"/>
+
+    </RelativeLayout>
+
+</RelativeLayout>

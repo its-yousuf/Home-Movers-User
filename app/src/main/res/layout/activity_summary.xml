@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.SummaryActivity">
+
+    <include android:id="@+id/toolbarLY"
+        layout="@layout/app_toolbar" />
+
+    <ScrollView
+        android:layout_below="@id/toolbarLY"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!--Location View-->
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentLeft="true"
+               android:layout_margin="5pt"
+                android:text="Location"
+                android:textColor="@color/colorPrimary"
+                android:textSize="30sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_weight="0.85">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <LinearLayout
+                            android:id="@+id/pickUpLL"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="5pt"
+                            android:weightSum="1">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="0.15"
+                                android:orientation="vertical"
+                                android:gravity="center">
+
+                                <androidx.appcompat.widget.AppCompatImageView
+                                    android:layout_width="10pt"
+                                    android:layout_height="10pt"
+                                    android:src="@drawable/ic_circle"
+                                    android:tint="@color/colorGreen">
+
+                                </androidx.appcompat.widget.AppCompatImageView>
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="0.85"
+                                android:orientation="vertical">
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/pickUpTV"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    style="@style/MediumTVBlack"/>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_below="@id/pickUpLL"
+                            android:layout_above="@id/dropOffLL"
+                            android:layout_marginTop="-5pt"
+                            android:layout_marginBottom="-5pt"
+                            android:weightSum="1">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="0.15"
+                                android:orientation="vertical"
+                                android:gravity="center">
+
+                                <View
+                                    android:layout_width="1.5pt"
+                                    android:background="@color/colorPrimary"
+                                    android:layout_height="match_parent"/>
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="0.85"
+                                android:orientation="vertical">
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/dropOffLL"
+                            android:layout_below="@id/pickUpLL"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="5pt"
+                            android:weightSum="1">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="0.15"
+                                android:orientation="vertical"
+                                android:gravity="center">
+
+                                <androidx.appcompat.widget.AppCompatImageView
+                                    android:layout_width="10pt"
+                                    android:layout_height="10pt"
+                                    android:src="@drawable/ic_circle"
+                                    android:tint="@color/colorPrimary">
+
+                                </androidx.appcompat.widget.AppCompatImageView>
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="0.85"
+                                android:orientation="vertical">
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/dropOffTV"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    style="@style/MediumTVBlack"/>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_weight="0.15"
+                    android:gravity="center">
+
+                    <com.google.android.material.floatingactionbutton.FloatingActionButton
+                        android:id="@+id/editLocationFAB"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:fabSize="mini"
+                        android:src="@drawable/ic_edit"
+                        android:tint="@android:color/white"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_marginLeft="5pt"
+                android:layout_marginRight="5pt"
+                android:layout_marginTop="2pt"
+                android:layout_height="1dp"
+                android:background="@color/colorGrey"/>
+
+            <!--Items View-->
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_margin="5pt"
+                android:text="Furniture Items"
+                android:textColor="@color/colorPrimary"
+                android:textSize="30sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_weight="0.85">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/furnitureRV"
+                        android:layout_below="@id/addRL"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_weight="0.15"
+                    android:gravity="center">
+
+                    <com.google.android.material.floatingactionbutton.FloatingActionButton
+                        android:id="@+id/editItemsFAB"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:fabSize="mini"
+                        android:src="@drawable/ic_edit"
+                        android:tint="@android:color/white"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_marginLeft="5pt"
+                android:layout_marginRight="5pt"
+                android:layout_marginTop="2pt"
+                android:layout_height="1dp"
+                android:background="@color/colorGrey"/>
+
+            <!--Vehicle View-->
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_margin="5pt"
+                android:text="Vehicle"
+                android:textColor="@color/colorPrimary"
+                android:textSize="30sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:layout_weight="0.85">
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/vehicleIconIV"
+                            android:layout_width="30pt"
+                            android:layout_height="30pt"
+                            android:layout_marginLeft="5pt"
+                            android:layout_marginRight="5pt"
+                            android:background="@drawable/border"
+                            android:layout_centerVertical="true"
+                            android:tint="@color/colorPrimary"
+                            android:padding="5pt"/>
+
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/vehicleNameTV"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentLeft="true"
+                            android:layout_marginTop="2pt"
+                            android:layout_marginBottom="2pt"
+                            android:textColor="@color/colorPrimary"
+                            android:textSize="20sp"
+                            android:textStyle="bold"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/workersQtyTV"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/vehicleNameTV"
+                            android:layout_marginBottom="2pt"
+                            android:drawableLeft="@drawable/ic_group"
+                            android:drawablePadding="3pt"
+                            android:drawableTint="@color/colorPrimary"
+                            style="@style/MediumTVBlack"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/floorQtyTV"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@id/workersQtyTV"
+                            android:layout_marginBottom="2pt"
+                            android:drawableLeft="@drawable/ic_layers"
+                            android:drawablePadding="3pt"
+                            android:drawableTint="@color/colorPrimary"
+                            style="@style/MediumTVBlack"/>
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_weight="0.15"
+                    android:gravity="center">
+
+                    <com.google.android.material.floatingactionbutton.FloatingActionButton
+                        android:id="@+id/editVehicleFAB"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:fabSize="mini"
+                        android:src="@drawable/ic_edit"
+                        android:tint="@android:color/white"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/totalRL"
+                android:layout_marginTop="5pt"
+                android:layout_marginLeft="5pt"
+                android:layout_marginRight="5pt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/colorPrimary">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_margin="5pt"
+                    android:text="Total"
+                    android:textColor="@color/colorWhite"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="true"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/totalFareTV"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:text="0 Rs."
+                    android:layout_margin="5pt"
+                    android:textColor="@color/colorWhite"
+                    android:textSize="24sp"
+                    android:textStyle="bold"/>
+
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_marginLeft="5pt"
+                android:layout_marginRight="5pt"
+                android:layout_marginTop="2pt"
+                android:layout_height="1dp"
+                android:background="@color/colorGrey"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/bookRideBN"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Book a ride"
+                android:layout_margin="10pt"
+                android:background="@drawable/round_button"
+                android:textAllCaps="true"
+                android:textColor="@color/colorWhite"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>
+
+
+<!--<RelativeLayout-->
+<!--android:layout_width="match_parent"-->
+<!--android:layout_height="match_parent">-->
+
+<!--<TextView-->
+<!--    android:id="@+id/pickupTV"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="5pt"-->
+<!--    android:textStyle="bold"-->
+<!--    android:text="Pickup Location:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceLarge"-->
+<!--    android:textColor="@color/colorBlack" />-->
+
+<!--<TextView-->
+<!--    android:id="@+id/pickupTV2"-->
+<!--    android:layout_below="@id/pickupTV"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="3pt"-->
+<!--    android:text="Pickup Location:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceMedium" />-->
+
+<!--<TextView-->
+<!--    android:id="@+id/dropoffTV"-->
+<!--    android:layout_below="@id/pickupTV2"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="5pt"-->
+<!--    android:textStyle="bold"-->
+<!--    android:text="Dropoff Location:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceLarge"-->
+<!--    android:textColor="@color/colorBlack" />-->
+
+<!--<TextView-->
+<!--    android:id="@+id/dropoffTV2"-->
+<!--    android:layout_below="@id/dropoffTV"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="3pt"-->
+<!--    android:text="Dropoff Location:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceMedium"/>-->
+<!--<TextView-->
+<!--    android:id="@+id/itemsTV"-->
+<!--    android:layout_below="@id/dropoffTV2"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="5pt"-->
+<!--    android:textStyle="bold"-->
+<!--    android:text="Items:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceLarge"-->
+<!--    android:textColor="@color/colorBlack" />-->
+
+<!--<androidx.recyclerview.widget.RecyclerView-->
+<!--    android:id="@+id/itemsRV"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="3pt"-->
+<!--    android:layout_below="@id/itemsTV"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"/>-->
+
+<!--<TextView-->
+<!--    android:id="@+id/infoTV"-->
+<!--    android:layout_below="@id/itemsRV"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="5pt"-->
+<!--    android:textStyle="bold"-->
+<!--    android:text="Additional Information:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceLarge"-->
+<!--    android:textColor="@color/colorBlack" />-->
+
+<!--<TextView-->
+<!--    android:id="@+id/infoTV2"-->
+<!--    android:layout_below="@id/infoTV"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="3pt"-->
+<!--    android:text="Additional Information:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceMedium"/>-->
+<!--<TextView-->
+<!--    android:id="@+id/vehicleTV"-->
+<!--    android:layout_below="@id/infoTV2"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="5pt"-->
+<!--    android:textStyle="bold"-->
+<!--    android:text="Vehicle Type:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceLarge"-->
+<!--    android:textColor="@color/colorBlack" />-->
+
+<!--<TextView-->
+<!--    android:id="@+id/vehicleTV2"-->
+<!--    android:layout_below="@id/vehicleTV"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="3pt"-->
+<!--    android:text="Vehicle Type:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceMedium"/>-->
+
+<!--<TextView-->
+<!--    android:id="@+id/laboursTV"-->
+<!--    android:layout_below="@id/vehicleTV2"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_marginLeft="5pt"-->
+<!--    android:layout_marginRight="5pt"-->
+<!--    android:layout_marginTop="5pt"-->
+<!--    android:textStyle="bold"-->
+<!--    android:text="No. of Labours:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceLarge"-->
+<!--    android:textColor="@color/colorBlack" />-->
+
+<!--<TextView-->
+<!--    android:id="@+id/floorsTV"-->
+<!--    android:layout_below="@id/laboursTV"-->
+<!--    android:layout_width="wrap_content"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:layout_margin="5pt"-->
+<!--    android:textStyle="bold"-->
+<!--    android:text="No. of Floors:"-->
+<!--    android:textAppearance="?android:attr/textAppearanceLarge"-->
+<!--    android:textColor="@color/colorBlack" />-->
+
+<!--</RelativeLayout>-->
